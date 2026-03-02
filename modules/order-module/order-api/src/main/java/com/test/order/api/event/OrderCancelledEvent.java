@@ -1,0 +1,32 @@
+package com.test.order.api.event;
+
+import java.time.Instant;
+
+public class OrderCancelledEvent {
+    private String orderId;
+    private Instant timestamp;
+
+    public OrderCancelledEvent() {
+    }
+
+    public OrderCancelledEvent(String orderId, Instant timestamp) {
+        this.orderId = orderId;
+        this.timestamp = timestamp;
+    }
+
+    public String getOrderId() {
+        return orderId;
+    }
+
+    public void setOrderId(String orderId) {
+        this.orderId = orderId;
+    }
+
+    public Instant getTimestamp() {
+        return timestamp;
+    }
+
+    public void setTimestamp(Instant timestamp) {
+        this.timestamp = timestamp;
+    }
+}
